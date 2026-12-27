@@ -33,6 +33,12 @@
 - [曙语初阶](著作/曙语初阶.md)
 - [灵械公会人事部档案](著作/灵械公会人事部档案.md)
 
+## AI 使用说明 · AI Disclosure
+
+本项目由创作者主导世界观设计与设定取舍，使用生成式 AI 辅助构思、讨论、文献草拟与润色、设定整理，以及部分地图与美术素材制作。部分内容由 AI 生成后经多轮修改，仍可能存在疏漏；公开资料不代表所有细节已经逐一人工校验。
+
+The creator directs the setting and creative decisions. Generative AI assists with ideation, drafting, editing, organization, and selected visual/map assets. Some material is AI-generated and iteratively revised; the documentation remains a work in progress.
+
 ## 关于版本
 
 这是开发中项目的公开阅读资料，不是已发行游戏，也不包含模组源码、内部开发记录、测试存档或构建工具。基础设定中的 `[正式]`、`[暂定]`、`[候选]`、`[未知]` 表示现阶段的不同确定程度；世界内著作的叙事视角不一定等同于客观事实。历史旧说与新口径发生冲突时，以现行总纲的正式口径为准。
